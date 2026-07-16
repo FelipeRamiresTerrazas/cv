@@ -1,0 +1,83 @@
+\documentclass[9pt, letterpaper]{article}
+
+% --- Space Optimization & Hyperlinks ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.38in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+% Setup for professional blue clickable links
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue,
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{3pt}{1pt}
+
+\begin{document}
+	\pagestyle{empty}
+
+	% --- SPLIT HEADER ---
+	\noindent {\huge \textbf{Diego Souto Soler}} \hfill (14) 98130-1259 | Piracicaba, SP -- Brazil | \href{https://www.linkedin.com/}{\textbf{LinkedIn}} |
+	\\
+	\noindent {\large \textbf{AI Enablement \& Data Reliability Analyst}} \hfill \href{mailto:diegossoler@gmail.com}{\textbf{diegossoler@gmail.com}}
+
+	% Professional Summary
+	\section*{PROFESSIONAL SUMMARY}
+	\noindent IT professional with 8+ years of experience and an MBA in Data Science and Analytics (USP/Esalq), working at the intersection of applied AI, DevOps, and systems reliability. Administers the lifecycle and cost of generative AI tooling (Claude, Copilot, OpenAI/Anthropic APIs) company-wide, serves as technical reference for a CI/CD pipeline, and builds AI prototypes and integrations -- including an MCP server for direct data queries via Claude -- to accelerate internal AI adoption.
+
+	% Skills
+	\section*{SKILLS}
+	\noindent \textbf{AI \& Automation:} Claude (IDE, Extension, Terminal), GitHub Copilot, OpenAI \& Anthropic APIs (Integration \& Prototyping), MCP Server Development, PyTorch, Convolutional Neural Networks (CNN) for Computer Vision \\
+	\noindent \textbf{Data Engineering:} SQL Server (Advanced), ETL/ELT Pipelines, Stored Procedures, Views \& Jobs, Query Performance Optimization \\
+	\noindent \textbf{Programming:} Python, SQL, HTML / CSS / JavaScript \\
+	\noindent \textbf{CI/CD \& DevOps:} GitLab CI/CD (Build, Test, Validation, Deploy), Production Monitoring \& Alerting, Technical Team Leadership \\
+	\noindent \textbf{Analytics \& BI:} Power BI, Data Science
+
+	% Professional Experience
+	\section*{PROFESSIONAL EXPERIENCE}
+
+	\noindent \textbf{SmartBreeder} | IT Reliability Analyst\hfill Jun 2024 -- Present
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Administer technical access and monitor consumption/cost across \textbf{\textasciitilde30 generative AI accounts} (Claude, Copilot, OpenAI/Anthropic APIs) used company-wide.
+		\item Design and maintain internal AI integrations, including an \textbf{MCP server} connecting Claude directly to internal databases for natural-language data queries.
+		\item Serve as technical reference for the GitLab CI/CD pipeline (build, test, validation, production deploy); previously led it as tech lead, recruiting and structuring the team; now guide 3--4 junior/intern engineers on fixes and evolution.
+		\item Drive AI enablement across business areas, supporting developers and configuring tools (e.g., Claude IDE) to accelerate prototyping outside the tech team.
+		\item Monitor production error and instability alerts proactively, sustaining a self-built notification and ticketing pipeline.
+		\item Built a PyTorch CNN model to automatically count sugarcane borer moths in field traps (\textbf{\textasciitilde98\% accuracy}); grew from a business need into an MBA capstone and is now embedded in a field data-collection app, replacing manual counts with an automatic photo-based count.
+		\item Built a second PyTorch CNN model to classify satellite imagery (cloudy/clear) as a pre-filter, excluding unusable images before NDVI calculation (internal R\&D project).
+	\end{itemize}
+
+	\noindent \textbf{SmartBreeder} | ETL Developer\hfill Oct 2020 -- Jun 2024
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Developed and maintained ETL pipelines in SQL Server, building procedures, views, and jobs for downstream analytics.
+		\item Optimized queries, improving performance [confirmar m\'{e}trica], and strengthened documentation for continuous pipeline improvement.
+	\end{itemize}
+
+	\noindent \textbf{Newcon Software S/A} | Systems Developer \hfill Oct 2018 -- Oct 2020
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Developed and maintained ERP systems, building stored procedures and database improvements.
+	\end{itemize}
+
+	\noindent \textbf{Casa da Inform\'{a}tica} | IT Technician \hfill Jan 2017 -- Sep 2018
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Provided technical support and hardware/software maintenance for clients.
+	\end{itemize}
+
+	% Education
+	\section*{EDUCATION}
+	\noindent \textbf{MBA, Data Science and Analytics} -- USP/Esalq \hfill 2023 -- 2024 \\
+	\noindent \textbf{Technology Degree, Systems Analysis and Development} -- Anhanguera \hfill 2020 -- 2022 \\
+	\noindent \textbf{Certifications:} OpenAI API (Codecademy, 2025), Advanced Python (Codecademy, 2025), Front-End Engineer Path (Codecademy, 2025), BI and Data Warehouse (Alura, 2022)
+
+	% Languages
+	\section*{LANGUAGES}
+	\noindent Portuguese: Native \;|\; English: Intermediate Technical Proficiency
+
+\end{document}
