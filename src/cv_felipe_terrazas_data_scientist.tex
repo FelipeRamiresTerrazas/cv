@@ -1,0 +1,107 @@
+\documentclass[9pt, letterpaper]{article}
+
+% --- Space Optimization & Hyperlinks ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.3in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\linespread{0.90}
+
+% Setup for professional blue clickable links
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue,
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{3pt}{1pt}
+
+\begin{document}
+	\pagestyle{empty}
+
+	% --- SPLIT HEADER ---
+	\noindent {\huge \textbf{Felipe Ramires Terrazas}} \hfill +55 (19) 9 9969 2741 | \href{https://feliperamiresterrazas.github.io/professionalwebsite/}{\textbf{Website}} | \href{https://www.linkedin.com/in/felipe-ramires-terrazas/}{\textbf{LinkedIn}} |
+	\\
+	\noindent {\large \textbf{Data Scientist | Analytics Engineer}} \hfill \href{mailto:felipe.agro.terrazas@gmail.com}{\textbf{felipe.agro.terrazas@gmail.com}}
+
+	% Professional Summary
+	\section*{PROFESSIONAL SUMMARY}
+	\noindent Data Scientist with 8+ years building and shipping production Machine Learning systems (Prophet, XGBoost, ensemble models) on top of enterprise data pipelines in Snowflake/dbt. Hands-on with daily production model runs paired with automated data-quality testing, feature engineering, and model monitoring. Agricultural Engineering background brings a process-optimization, sensor-to-decision analytical lens that translates naturally to industrial and operational domains.
+
+	% Skills
+	\section*{SKILLS}
+	\noindent \textbf{Machine Learning \& Model Production:} Prophet, XGBoost, scikit-learn, Ensemble Models (XGBoost + Random Forest + Logistic Regression), SMOTE, Learning to Rank, Feature Engineering, Model Monitoring \& Retraining \\
+	\noindent \textbf{Data Engineering:} Snowflake, dbt (Modeling, Testing, Source Freshness, Data Contracts), SQL Performance Tuning, ETL/ELT Pipelines, Fivetran \\
+	\noindent \textbf{Programming:} Python, R, SQL (Snowflake / Oracle / SQL Server), DAX \\
+	\noindent \textbf{Leadership \& Strategy:} AI/ML Roadmap \& Strategy, Team Management, Stakeholder \& Executive Communication, Agile/SCRUM (Jira/Confluence)
+
+	% Professional Experience
+	\section*{PROFESSIONAL EXPERIENCE}
+
+	\noindent \textbf{YMX Logistics} | AI and Analytics Manager \hfill Jul 26 -- Present
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Built and deployed the company's first Machine Learning models into daily production runs, pairing predictions with automated data-quality testing (dbt) to keep model outputs reliable at scale.
+		\item Set the technical roadmap for AI adoption, introducing a vibe-coding workflow (Lovable $\rightarrow$ VS Code/GitHub) alongside the ML production pipeline, while leading a small data \& analytics team.
+	\end{itemize}
+
+	\noindent \begin{minipage}[t]{0.75\textwidth}
+		\textbf{YMX Logistics} | Analytics Engineer
+	\end{minipage}
+	\begin{minipage}[t]{0.25\textwidth}
+		\raggedleft Jul 25 -- Jul 26
+	\end{minipage}
+
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Architected Snowflake infrastructure (RBAC, warehouse sizing, schema design) and deployed dbt-based data observability controls (schema, referential integrity, source freshness, singular tests), eliminating recurring data discrepancy incidents upstream of ML use cases.
+		\item Engineered ETL/ELT pipelines transforming unstructured/semi-structured data into governed, analytics-ready Snowflake tables via a modular layered dbt architecture (raw $\rightarrow$ staging $\rightarrow$ marts), driving a \textbf{50\% reduction} in warehousing costs.
+	\end{itemize}
+
+	\noindent \begin{minipage}[t]{0.75\textwidth}
+		\textbf{WEX INC} | Risk Data Analyst
+	\end{minipage}
+	\begin{minipage}[t]{0.25\textwidth}
+		\raggedleft Nov 23 -- Jul 25
+	\end{minipage}
+
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Modeled Snowflake tables and views feeding ThoughtSpot's AI-driven natural language search, structuring data for accurate, context-aware model consumption by non-technical end users.
+		\item Developed and maintained dbt models and automated data-quality tests on Snowflake, ensuring accuracy and consistency of risk, collections, and fraud datasets consumed by downstream analytics and AI tools.
+		\item Conducted advanced SQL analyses to surface risk and fraud patterns in high-volume datasets, translating findings into prioritized, actionable recommendations for business teams.
+	\end{itemize}
+
+	\noindent \textbf{CMA CGM} | BPM Specialist \hfill Nov 21 -- Nov 23
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Led Digital Transformation initiatives including QlikSense analytics deployments and Python-based automation projects, improving operational visibility and enabling data-driven decisions at scale.
+	\end{itemize}
+
+	\noindent \textbf{SmartBreeder} | Business Intelligence Analyst \hfill Dec 19 -- Nov 21
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Built and maintained a SQL Server data warehouse and Power BI reporting layer, creating a single source of truth that supported strategic decision-making and eliminated data inconsistencies.
+	\end{itemize}
+
+	\noindent \textbf{Cargill} | Projects Intern \hfill Jan 19 -- Dec 19
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Delivered digital automation tools (Python, VBA, Power BI, Power Apps) for internal departments, streamlining workflows and freeing capacity for higher-value analytical work.
+	\end{itemize}
+
+	% Projects
+	\section*{PROJECTS | APPLIED ML PORTFOLIO \hfill \normalsize\href{https://feliperamiresterrazas.github.io/professionalwebsite/}{Portfolio}}
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item \textbf{Forecasting Logistics Yard Moves} \textit{(Python, Snowflake, Prophet, Matplotlib)}: Built an end-to-end forecasting pipeline pulling live operational data from Snowflake, training a Prophet time-series model to generate visual demand forecasts for operational yard-move planning.
+		\item \textbf{Flight Search Engine Intelligence (ZRR, CTR \& Learning to Rank)} \textit{(Python, XGBoost, Learning to Rank, Parquet)}: Consolidated 24 partitioned Parquet SERP files into a 96K-row DataFrame and trained a Learning-to-Rank XGBoost model (\textbf{NDCG@3 0.8464}) over 16 months of data, including the COVID-19 demand shock.
+		\item \textbf{Credit Card Fraud Detection} \textit{(Python, R, scikit-learn, XGBoost, SMOTE)}: Built a fraud-detection pipeline on a highly imbalanced dataset (fraud rate $<$0.2\%) using an XGBoost + Random Forest + Logistic Regression ensemble with SMOTE oversampling, statistically validated in R, reaching \textbf{94\%+ AUC-ROC}.
+		\item \textbf{DoorDash ETA Prediction (Supply \& Demand Signals)} \textit{(Python, XGBoost)}: Modeled delivery ETA for 197K orders using only operational supply/demand signals (no GPS), engineering utilization and capacity-pressure features to beat baseline by \textbf{20\% RMSE}.
+		\item \textbf{Foodpanda Vendor Performance \& Churn Risk} \textit{(Python, scikit-learn, Random Forest)}: Built an end-to-end pipeline across 11 Asian markets consolidating 187K vendors and 3M reviews, delivering a Random Forest churn-risk classifier (\textbf{AUC 0.966}) with a tiered intervention framework.
+	\end{itemize}
+
+	% Education
+	\section*{EDUCATION}
+	\noindent \textbf{Agricultural Engineering} -- University of S\~{a}o Paulo (ESALQ) \hfill Jan 15 -- Dec 19 \\
+	\noindent \textbf{MBAs:} Business Intelligence (2021), Applied Data Science (2022), Big Data \& Analytics (2023), IT Project Management (2024).
+
+\end{document}
