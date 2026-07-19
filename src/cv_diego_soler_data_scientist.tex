@@ -1,0 +1,76 @@
+\documentclass[9pt, letterpaper]{article}
+
+% --- Space Optimization & Hyperlinks ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.38in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+% Setup for professional blue clickable links
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue,
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{3pt}{1pt}
+
+\begin{document}
+	\pagestyle{empty}
+
+	% --- SPLIT HEADER ---
+	\noindent {\huge \textbf{Diego Souto Soler}} \hfill (14) 98130-1259 | Brazil | \href{https://www.linkedin.com/}{\textbf{LinkedIn}} |
+	\\
+	\noindent {\large \textbf{Data Scientist}} \hfill \href{mailto:diegossoler@gmail.com}{\textbf{diegossoler@gmail.com}}
+
+	% Professional Summary
+	\section*{PROFESSIONAL SUMMARY}
+	\noindent Data Scientist with an MBA in Data Science and Analytics (USP/Esalq) and 8+ years of IT/software background, specialized in applying deep learning (PyTorch, CNNs) to real business problems in agriculture -- from computer-vision-based pest counting to satellite image pre-processing -- and shipping models into production tools used directly by field teams.
+
+	% Skills
+	\section*{SKILLS}
+	\noindent \textbf{Machine Learning:} PyTorch, Convolutional Neural Networks (CNN), Computer Vision, Model Development \& Deployment \\
+	\noindent \textbf{Programming:} Python, SQL, HTML / CSS / JavaScript \\
+	\noindent \textbf{Data Science \& Engineering:} Data Science, SQL Server, ETL/ELT Pipelines, Query Performance Optimization \\
+	\noindent \textbf{AI Tooling (Context):} Claude, GitHub Copilot, OpenAI \& Anthropic APIs, MCP Server Development \\
+	\noindent \textbf{Engineering Practices (Context):} GitLab CI/CD, Production Monitoring \& Alerting
+
+	% Professional Experience
+	\section*{PROFESSIONAL EXPERIENCE}
+
+	\noindent \textbf{SmartBreeder} | IT Reliability Analyst \hfill Jun 2024 -- Present
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Built a PyTorch CNN model to automatically count sugarcane borer moths in field traps (\textbf{$\sim$98\% accuracy}); the project began as a business need, became the capstone for an MBA in Data Science and Analytics, and is now embedded in a field data-collection app that lets teams photograph a trap and get an automatic count.
+		\item Built a second PyTorch CNN model to classify satellite imagery as cloudy or clear, acting as a pre-filter that excludes unusable images before NDVI vegetation-index calculation (internal R\&D project).
+		\item Design and maintain internal AI integrations, including an MCP server connecting Claude directly to internal databases for natural-language data queries.
+		\item Administer technical access and monitor consumption/cost across \textbf{$\sim$30 generative AI accounts} (Claude, Copilot, OpenAI/Anthropic APIs) used company-wide.
+		\item Serve as technical reference for the GitLab CI/CD pipeline (build, test, validation, production deploy), the engineering environment supporting model delivery into production.
+	\end{itemize}
+
+	\noindent \textbf{SmartBreeder} | ETL Developer \hfill Oct 2020 -- Jun 2024
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Developed and maintained ETL pipelines in SQL Server, building procedures, views, and jobs -- foundational data-handling experience underpinning later machine learning work.
+		\item Optimized queries, improving performance [confirm metric], and strengthened documentation for continuous pipeline improvement.
+	\end{itemize}
+
+	\noindent \textbf{Newcon Software S/A} | Systems Developer \hfill Oct 2018 -- Oct 2020
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Developed and maintained ERP systems, building stored procedures and database improvements.
+	\end{itemize}
+
+	% Education
+	\section*{EDUCATION}
+	\noindent \textbf{MBA, Data Science and Analytics} -- USP/Esalq \hfill 2023 -- 2024 \\
+	\noindent \textbf{Technology Degree, Systems Analysis and Development} -- Anhanguera \hfill 2020 -- 2022 \\
+	\noindent \textbf{Certifications:} OpenAI API (Codecademy, 2025), Advanced Python (Codecademy, 2025), BI and Data Warehouse (Alura, 2022)
+
+	% Languages
+	\section*{LANGUAGES}
+	\noindent Portuguese: Native \;|\; English: Intermediate Technical Proficiency
+
+\end{document}

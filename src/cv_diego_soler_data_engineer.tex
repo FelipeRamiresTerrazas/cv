@@ -1,0 +1,77 @@
+\documentclass[9pt, letterpaper]{article}
+
+% --- Space Optimization & Hyperlinks ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.38in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+% Setup for professional blue clickable links
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue,
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{3pt}{1pt}
+
+\begin{document}
+	\pagestyle{empty}
+
+	% --- SPLIT HEADER ---
+	\noindent {\huge \textbf{Diego Souto Soler}} \hfill (14) 98130-1259 | Brazil | \href{https://www.linkedin.com/}{\textbf{LinkedIn}} |
+	\\
+	\noindent {\large \textbf{Data Engineer}} \hfill \href{mailto:diegossoler@gmail.com}{\textbf{diegossoler@gmail.com}}
+
+	% Professional Summary
+	\section*{PROFESSIONAL SUMMARY}
+	\noindent IT professional with 8+ years of experience and an MBA in Data Science and Analytics (USP/Esalq), specialized in building and maintaining ETL pipelines, CI/CD delivery, and data/AI systems integration. Administers the lifecycle and infrastructure of generative AI tooling company-wide and builds data integration projects such as an MCP server connecting Claude directly to internal databases.
+
+	% Skills
+	\section*{SKILLS}
+	\noindent \textbf{Data Engineering:} SQL Server (Advanced), ETL/ELT Pipelines, Stored Procedures, Views \& Jobs, Query Performance Optimization \\
+	\noindent \textbf{CI/CD \& DevOps:} GitLab CI/CD (Build, Test, Validation, Deploy), Production Monitoring \& Alerting, Technical Team Leadership \\
+	\noindent \textbf{AI Systems Integration:} MCP Server Development, Claude / Copilot / OpenAI \& Anthropic API Integration, GenAI Tooling Administration ($\sim$30 Accounts) \\
+	\noindent \textbf{Programming:} Python, SQL, HTML / CSS / JavaScript \\
+	\noindent \textbf{Applied Machine Learning (Context):} PyTorch, Convolutional Neural Networks (CNN) for Computer Vision
+
+	% Professional Experience
+	\section*{PROFESSIONAL EXPERIENCE}
+
+	\noindent \textbf{SmartBreeder} | IT Reliability Analyst \hfill Jun 2024 -- Present
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Serve as technical reference for the GitLab CI/CD pipeline (build, test, validation, production deploy); previously led it as tech lead, recruiting and structuring the team; now guide 3--4 junior/intern engineers on fixes and evolution.
+		\item Design and maintain internal AI integrations, including an \textbf{MCP server} connecting Claude directly to internal databases, building a natural-language data-access layer for non-technical users.
+		\item Administer technical access and monitor consumption/cost across \textbf{$\sim$30 generative AI accounts} (Claude, Copilot, OpenAI/Anthropic APIs), managing GenAI tooling infrastructure company-wide.
+		\item Monitor production error and instability alerts proactively, sustaining a self-built notification and ticketing pipeline.
+		\item Drive AI enablement across business areas, supporting developers and configuring tools (e.g., Claude IDE) to accelerate prototyping outside the tech team.
+		\item Applied PyTorch CNN models to production data pipelines: automated pest counting (\textbf{$\sim$98\% accuracy}) integrated into a field data-collection app, and satellite-image pre-filtering ahead of NDVI calculation.
+	\end{itemize}
+
+	\noindent \textbf{SmartBreeder} | ETL Developer \hfill Oct 2020 -- Jun 2024
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Developed and maintained ETL pipelines in SQL Server, building procedures, views, and jobs powering downstream analytics.
+		\item Optimized queries, improving performance [confirm metric], and strengthened documentation for continuous pipeline improvement.
+	\end{itemize}
+
+	\noindent \textbf{Newcon Software S/A} | Systems Developer \hfill Oct 2018 -- Oct 2020
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Developed and maintained ERP systems, building stored procedures and database improvements.
+	\end{itemize}
+
+	% Education
+	\section*{EDUCATION}
+	\noindent \textbf{MBA, Data Science and Analytics} -- USP/Esalq \hfill 2023 -- 2024 \\
+	\noindent \textbf{Technology Degree, Systems Analysis and Development} -- Anhanguera \hfill 2020 -- 2022 \\
+	\noindent \textbf{Certifications:} OpenAI API (Codecademy, 2025), Advanced Python (Codecademy, 2025)
+
+	% Languages
+	\section*{LANGUAGES}
+	\noindent Portuguese: Native \;|\; English: Intermediate Technical Proficiency
+
+\end{document}
