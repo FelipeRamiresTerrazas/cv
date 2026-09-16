@@ -165,4 +165,4 @@ Only `.tex` source files and final `.pdf` outputs are committed.
 ## Author
 
 **Felipe Ramires Terrazas** — Senior Data & BI Analyst  
-[LinkedIn](https://www.linkedin.com/in/felipe-ramires-terrazas/) · [Website](https://feliperamiresterrazas.github.io/professionalwebsite/) · [felipe.agro.terrazas@gmail.com](mailto:felipe.agro.terrazas@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/felipe-ramires-terrazas/) · [Website](https://feliperamiresterrazas.github.io/professionalwebsite/) · [framiresterrazas@gmail.com](mailto:framiresterrazas@gmail.com)

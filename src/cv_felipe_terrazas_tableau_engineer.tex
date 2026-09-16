@@ -1,0 +1,91 @@
+\documentclass[9pt, letterpaper]{article}
+
+% --- Space Optimization & Hyperlinks ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.42in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+
+% Setup for professional blue clickable links
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	urlcolor=blue,
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{6pt}{3pt}
+
+\begin{document}
+	\pagestyle{empty}
+
+	% --- SPLIT HEADER ---
+	\noindent {\huge \textbf{Felipe Ramires Terrazas}} \hfill +55 (19) 9 9969 2741 | \href{https://feliperamiresterrazas.github.io/professionalwebsite/}{\textbf{Website}} | \href{https://www.linkedin.com/in/felipe-ramires-terrazas/}{\textbf{LinkedIn}} |
+	\\
+	\noindent {\large \textbf{Data Engineer}} \hfill \href{mailto:framiresterrazas@gmail.com}{\textbf{framiresterrazas@gmail.com}}
+
+	% Professional Summary
+	\section*{PROFESSIONAL SUMMARY}
+	\noindent BI/Analytics Engineer with 7+ years of experience, building and maintaining Tableau, Power BI, Qliksense and Domo dashboards, backed by hands-on Snowflake and dbt experience designing end-to-end engineering and analytics infrastructure. Background in QlikSense-to-Tableau migration in a global shipping company, rebuilding legacy Redshift-based Tableau reporting on new Snowflake marts inside a regulated financial services environment, and standing up an analytics practice from scratch (Snowflake, dbt, CI/CD, Domo, and Tableau) for a logistics company. Comfortable translating financial and operational KPIs (fraud, collections, portfolio risk) into executive-facing visuals, and consuming data from business systems such as Salesforce, Hubspot  and ADP into governed warehouse layers for reporting.
+
+	% Skills
+	\section*{SKILLS}
+	\noindent \textbf{Tableau:} Dashboard \& Report Development, Calculated Fields, Performance Optimization, Executive Reporting, QlikSense-to-Tableau Migration \\
+	\noindent \textbf{Snowflake \& Data Modeling:} Semantic/Consumption Layer Design, RBAC, Warehouse Sizing, Cost Optimization, SQL Performance Tuning \\
+	\noindent \textbf{Data Engineering:} dbt (Modeling, Testing, Source Freshness), ETL/ELT (incl. Redshift-to-Snowflake Migration), Fivetran, CI/CD (GitHub Actions, git), Python \\
+	\noindent \textbf{BI \& Integrations:} Domo, Power BI, Salesforce Data Integration, QlikSense \\
+	\noindent \textbf{Domain:} Financial Services (Fraud, Collections, Risk Portfolio Reporting), Logistics \\
+	\noindent \textbf{Collaboration \& Governance:} Agile/SCRUM (Jira/Confluence), Data Governance (Alation), Stakeholder \& Executive Communication
+
+	% Professional Experience
+	\section*{PROFESSIONAL EXPERIENCE}
+
+	\noindent \textbf{Velozient LLC} | Data Engineer \hfill Jul 25 - Present
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Structured the company's analytics practice from the ground up on Snowflake, defining RBAC policies, warehouse sizing, and schema design to serve as the system of record for all business-critical data.
+		\item Build and maintain Tableau and Domo dashboards for business stakeholders, configuring native Snowflake-Domo connectivity to support governed, self-service reporting.
+		\item Set up CI/CD pipelines in GitHub for dbt deployments and authored schema, referential integrity, and source freshness tests to keep dashboard-facing marts reliable.
+		\item Drove a \textbf{50\% reduction} in Snowflake warehousing costs through query optimization and warehouse auto-suspend tuning.
+	\end{itemize}
+
+	\noindent \begin{minipage}[t]{0.75\textwidth}
+		\textbf{WEX INC} | Risk Data Analyst
+	\end{minipage}
+	\begin{minipage}[t]{0.25\textwidth}
+		\raggedleft Nov 23 - Jul 25
+	\end{minipage}
+
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Led the migration of Tableau reporting off Redshift onto newly built Snowflake data marts, rebuilding legacy dashboards on top of new dbt models with no disruption to business users.
+		\item Modeled Snowflake tables consuming Salesforce data alongside internal risk systems, feeding Tableau dashboards used for portfolio and collections reporting.
+		\item Developed dbt models and data quality tests on Snowflake for risk, fraud, and collections datasets, partnering with Data Engineering to keep marts and dashboards in sync.
+		\item Conducted SQL analyses to surface fraud and risk patterns in a regulated financial services environment, translating findings into Tableau visuals for business and compliance stakeholders.
+	\end{itemize}
+
+	\noindent \textbf{CMA CGM} | BPM Specialist \hfill Nov 21 - Nov 23
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Led a migration from QlikSense to Tableau for core operational reporting, rebuilding dashboards and retraining business users through the cutover.
+		\item Established analytics governance, best practices, and documentation standards in Confluence, driving adoption of the new Tableau environment across business units.
+	\end{itemize}
+
+	\noindent \textbf{SmartBreeder} | Business Intelligence Analyst \hfill Dec 19 - Nov 21
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Built and maintained a SQL Server data warehouse and Power BI reporting layer, creating a single source of truth that supported strategic decision-making and eliminated data inconsistencies.
+		\item Drove analytics adoption by delivering structured Power BI training across all skill levels, empowering teams to independently build dashboards and answer data questions.
+	\end{itemize}
+
+	\noindent \textbf{Cargill} | Projects Intern \hfill Jan 19 - Dec 19
+	\begin{itemize}[noitemsep, topsep=0pt, leftmargin=1.5em, rightmargin=0.5cm]
+		\item Delivered digital automation tools (Python, VBA, Power BI, Power Apps) for internal departments, streamlining workflows and freeing capacity for higher-value analytical work.
+	\end{itemize}
+
+	% Education
+	\section*{EDUCATION}
+	\noindent \textbf{Agricultural Engineering} - University of S\~{a}o Paulo (ESALQ) \hfill Jan 15 - Dec 19 \\
+	\noindent \textbf{MBAs:} IT Project Management (2024), Big Data \& Analytics (2023), Logistics Management \& Production Engineering (2023), Applied Data Science (2022), Business Intelligence (2021).
+
+\end{document}
